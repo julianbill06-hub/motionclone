@@ -1,0 +1,513 @@
+[
+ {
+  "scene": 0,
+  "start": 0.0,
+  "dur": 5.044,
+  "words": [
+   {
+    "w": "In",
+    "s": 1.45,
+    "e": 1.647,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "this",
+    "s": 1.647,
+    "e": 1.958,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "town,",
+    "s": 1.958,
+    "e": 2.268,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "nobody",
+    "s": 2.268,
+    "e": 2.691,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "husses",
+    "s": 2.691,
+    "e": 3.114,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "louder",
+    "s": 3.114,
+    "e": 3.537,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "than",
+    "s": 3.537,
+    "e": 3.848,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "our",
+    "s": 3.848,
+    "e": 4.101,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "neighbors.",
+    "s": 4.101,
+    "e": 4.694,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5.044,
+  "dur": 3.6,
+  "words": [
+   {
+    "w": "Every",
+    "s": 5.164,
+    "e": 5.619,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "night.",
+    "s": 5.619,
+    "e": 6.075,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Three",
+    "s": 6.075,
+    "e": 6.53,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "A.M.",
+    "s": 6.53,
+    "e": 6.776,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "The",
+    "s": 6.776,
+    "e": 7.091,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "same",
+    "s": 7.091,
+    "e": 7.477,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "sound.",
+    "s": 7.477,
+    "e": 7.932,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8.644,
+  "dur": 3.026,
+  "words": [
+   {
+    "w": "The",
+    "s": 8.764,
+    "e": 9.034,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "whole",
+    "s": 9.034,
+    "e": 9.425,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "street",
+    "s": 9.425,
+    "e": 9.876,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "heard",
+    "s": 9.876,
+    "e": 10.267,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "it.",
+    "s": 10.267,
+    "e": 10.478,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Nobody",
+    "s": 10.478,
+    "e": 10.929,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "slept.",
+    "s": 10.929,
+    "e": 11.319,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 11.669,
+  "dur": 4.126,
+  "words": [
+   {
+    "w": "Leo",
+    "s": 11.789,
+    "e": 12.031,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "thought",
+    "s": 12.031,
+    "e": 12.488,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "they",
+    "s": 12.488,
+    "e": 12.784,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "were",
+    "s": 12.784,
+    "e": 13.08,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "fighting.",
+    "s": 13.08,
+    "e": 13.591,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Mia",
+    "s": 13.591,
+    "e": 13.833,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "thought...",
+    "s": 13.833,
+    "e": 14.29,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "something",
+    "s": 14.29,
+    "e": 14.854,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "way",
+    "s": 14.854,
+    "e": 15.096,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "worse.",
+    "s": 15.096,
+    "e": 15.445,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 15.795,
+  "dur": 3.0,
+  "words": [
+   {
+    "w": "Okay.",
+    "s": 15.995,
+    "e": 16.344,
+    "leo": true,
+    "voice": "am_puck"
+   },
+   {
+    "w": "On",
+    "s": 16.344,
+    "e": 16.566,
+    "leo": true,
+    "voice": "am_puck"
+   },
+   {
+    "w": "three...",
+    "s": 16.566,
+    "e": 16.978,
+    "leo": true,
+    "voice": "am_puck"
+   },
+   {
+    "w": "we",
+    "s": 16.978,
+    "e": 17.199,
+    "leo": true,
+    "voice": "am_puck"
+   },
+   {
+    "w": "look.",
+    "s": 17.199,
+    "e": 17.548,
+    "leo": true,
+    "voice": "am_puck"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 18.795,
+  "dur": 5.2,
+  "words": [
+   {
+    "w": "It",
+    "s": 19.295,
+    "e": 19.532,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "was",
+    "s": 19.532,
+    "e": 19.837,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Grandma",
+    "s": 19.837,
+    "e": 20.412,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Rose.",
+    "s": 20.412,
+    "e": 20.784,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Eighty-three",
+    "s": 20.784,
+    "e": 21.629,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "years",
+    "s": 21.629,
+    "e": 22.069,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "old.",
+    "s": 22.069,
+    "e": 22.373,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 23.995,
+  "dur": 2.6,
+  "words": [
+   {
+    "w": "You",
+    "s": 24.245,
+    "e": 24.648,
+    "leo": true,
+    "voice": "bf_emma"
+   },
+   {
+    "w": "two.",
+    "s": 24.648,
+    "e": 25.05,
+    "leo": true,
+    "voice": "bf_emma"
+   },
+   {
+    "w": "Gloves",
+    "s": 25.05,
+    "e": 25.72,
+    "leo": true,
+    "voice": "bf_emma"
+   },
+   {
+    "w": "on.",
+    "s": 25.72,
+    "e": 26.033,
+    "leo": true,
+    "voice": "bf_emma"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 26.595,
+  "dur": 7.4,
+  "words": [
+   {
+    "w": "Three",
+    "s": 26.695,
+    "e": 27.081,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "weeks",
+    "s": 27.081,
+    "e": 27.467,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "later...",
+    "s": 27.467,
+    "e": 27.852,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 33.995,
+  "dur": 5.0,
+  "words": [
+   {
+    "w": "Now",
+    "s": 34.095,
+    "e": 34.365,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "the",
+    "s": 34.365,
+    "e": 34.634,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "whole",
+    "s": 34.634,
+    "e": 35.023,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "town",
+    "s": 35.023,
+    "e": 35.352,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "husses.",
+    "s": 35.352,
+    "e": 35.801,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Would",
+    "s": 35.801,
+    "e": 36.19,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "you",
+    "s": 36.19,
+    "e": 36.46,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "train",
+    "s": 36.46,
+    "e": 36.849,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "with",
+    "s": 36.849,
+    "e": 37.178,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Grandma?",
+    "s": 37.178,
+    "e": 37.687,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Comment",
+    "s": 37.687,
+    "e": 38.195,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "HUSS.",
+    "s": 38.195,
+    "e": 38.525,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ }
+]
