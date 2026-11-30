@@ -1,0 +1,849 @@
+[
+ {
+  "scene": 0,
+  "start": 0.0,
+  "dur": 3.954,
+  "words": [
+   {
+    "w": "In",
+    "s": 0.12,
+    "e": 0.322,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "this",
+    "s": 0.322,
+    "e": 0.638,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "town,",
+    "s": 0.638,
+    "e": 0.955,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "there's",
+    "s": 0.955,
+    "e": 1.387,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "one",
+    "s": 1.387,
+    "e": 1.646,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "word",
+    "s": 1.646,
+    "e": 1.963,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "you",
+    "s": 1.963,
+    "e": 2.222,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "never",
+    "s": 2.222,
+    "e": 2.596,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "say",
+    "s": 2.596,
+    "e": 2.856,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "three",
+    "s": 2.856,
+    "e": 3.23,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "times.",
+    "s": 3.23,
+    "e": 3.604,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3.954,
+  "dur": 3.867,
+  "words": [
+   {
+    "w": "Not",
+    "s": 4.074,
+    "e": 4.311,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "in",
+    "s": 4.311,
+    "e": 4.496,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "school.",
+    "s": 4.496,
+    "e": 4.891,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Not",
+    "s": 4.891,
+    "e": 5.128,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "at",
+    "s": 5.128,
+    "e": 5.312,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "night.",
+    "s": 5.312,
+    "e": 5.655,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "And",
+    "s": 5.655,
+    "e": 5.892,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "never...",
+    "s": 5.892,
+    "e": 6.234,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "in",
+    "s": 6.234,
+    "e": 6.418,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "front",
+    "s": 6.418,
+    "e": 6.761,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "of",
+    "s": 6.761,
+    "e": 6.945,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "a",
+    "s": 6.945,
+    "e": 7.077,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "mirror.",
+    "s": 7.077,
+    "e": 7.472,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7.822,
+  "dur": 3.112,
+  "words": [
+   {
+    "w": "Leo's",
+    "s": 7.942,
+    "e": 8.265,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "cousin",
+    "s": 8.265,
+    "e": 8.705,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Jayden",
+    "s": 8.705,
+    "e": 9.145,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "thought",
+    "s": 9.145,
+    "e": 9.644,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "it",
+    "s": 9.644,
+    "e": 9.85,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "was",
+    "s": 9.85,
+    "e": 10.114,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "a",
+    "s": 10.114,
+    "e": 10.261,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "joke.",
+    "s": 10.261,
+    "e": 10.584,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 10.934,
+  "dur": 3.974,
+  "words": [
+   {
+    "w": "He",
+    "s": 11.054,
+    "e": 11.219,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "walked",
+    "s": 11.219,
+    "e": 11.571,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "into",
+    "s": 11.571,
+    "e": 11.83,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "the",
+    "s": 11.83,
+    "e": 12.042,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "school",
+    "s": 12.042,
+    "e": 12.394,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "bathroom,",
+    "s": 12.394,
+    "e": 12.841,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "looked",
+    "s": 12.841,
+    "e": 13.194,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "in",
+    "s": 13.194,
+    "e": 13.358,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "the",
+    "s": 13.358,
+    "e": 13.57,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "mirror,",
+    "s": 13.57,
+    "e": 13.923,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "and",
+    "s": 13.923,
+    "e": 14.134,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "said",
+    "s": 14.134,
+    "e": 14.393,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "it.",
+    "s": 14.393,
+    "e": 14.558,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 14.908,
+  "dur": 1.5,
+  "words": [
+   {
+    "w": "Huzz.",
+    "s": 15.028,
+    "e": 15.69,
+    "leo": true,
+    "voice": "am_liam"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 16.408,
+  "dur": 1.8,
+  "words": [
+   {
+    "w": "The",
+    "s": 16.528,
+    "e": 16.758,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "lights",
+    "s": 16.758,
+    "e": 17.142,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "flickered.",
+    "s": 17.142,
+    "e": 17.679,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 18.208,
+  "dur": 1.7,
+  "words": [
+   {
+    "w": "Huzz?",
+    "s": 18.328,
+    "e": 19.04,
+    "leo": true,
+    "voice": "am_liam"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 19.908,
+  "dur": 4.027,
+  "words": [
+   {
+    "w": "The",
+    "s": 20.028,
+    "e": 20.286,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "rain",
+    "s": 20.286,
+    "e": 20.601,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "stopped.",
+    "s": 20.601,
+    "e": 21.089,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Every",
+    "s": 21.089,
+    "e": 21.462,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "phone",
+    "s": 21.462,
+    "e": 21.835,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "in",
+    "s": 21.835,
+    "e": 22.035,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "the",
+    "s": 22.035,
+    "e": 22.294,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "building",
+    "s": 22.294,
+    "e": 22.838,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "went",
+    "s": 22.838,
+    "e": 23.154,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "silent.",
+    "s": 23.154,
+    "e": 23.584,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 23.934,
+  "dur": 3.211,
+  "words": [
+   {
+    "w": "Leo",
+    "s": 24.054,
+    "e": 24.278,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "burst",
+    "s": 24.278,
+    "e": 24.601,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "through",
+    "s": 24.601,
+    "e": 25.024,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "the",
+    "s": 25.024,
+    "e": 25.248,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "door,",
+    "s": 25.248,
+    "e": 25.521,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "screaming,",
+    "s": 25.521,
+    "e": 26.044,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Don't!",
+    "s": 26.264,
+    "e": 26.795,
+    "leo": true,
+    "voice": "am_puck"
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 27.145,
+  "dur": 1.7,
+  "words": [
+   {
+    "w": "Huzz!",
+    "s": 27.265,
+    "e": 27.95,
+    "leo": true,
+    "voice": "am_liam"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 28.845,
+  "dur": 6.256,
+  "words": [
+   {
+    "w": "His",
+    "s": 28.965,
+    "e": 29.251,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "reflection",
+    "s": 29.251,
+    "e": 29.981,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "didn't",
+    "s": 29.981,
+    "e": 30.393,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "move",
+    "s": 30.393,
+    "e": 30.743,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "with",
+    "s": 30.743,
+    "e": 31.092,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "him",
+    "s": 31.092,
+    "e": 31.377,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "anymore.",
+    "s": 31.377,
+    "e": 31.917,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "It",
+    "s": 31.917,
+    "e": 32.139,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "just",
+    "s": 32.139,
+    "e": 32.488,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "smiled...",
+    "s": 32.488,
+    "e": 32.964,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "and",
+    "s": 32.964,
+    "e": 33.25,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "said,",
+    "s": 33.25,
+    "e": 33.599,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Bruzz.",
+    "s": 33.819,
+    "e": 34.751,
+    "leo": true,
+    "voice": "am_onyx"
+   }
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 35.101,
+  "dur": 6.417,
+  "words": [
+   {
+    "w": "Jayden",
+    "s": 35.221,
+    "e": 35.657,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "hasn't",
+    "s": 35.657,
+    "e": 36.034,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "been",
+    "s": 36.034,
+    "e": 36.353,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "seen",
+    "s": 36.353,
+    "e": 36.672,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "since.",
+    "s": 36.672,
+    "e": 37.049,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "But",
+    "s": 37.049,
+    "e": 37.31,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "if",
+    "s": 37.31,
+    "e": 37.513,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "you",
+    "s": 37.513,
+    "e": 37.774,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "walk",
+    "s": 37.774,
+    "e": 38.094,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "past",
+    "s": 38.094,
+    "e": 38.413,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "that",
+    "s": 38.413,
+    "e": 38.732,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "mirror",
+    "s": 38.732,
+    "e": 39.167,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "at",
+    "s": 39.167,
+    "e": 39.37,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "night...",
+    "s": 39.37,
+    "e": 39.747,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "you",
+    "s": 39.747,
+    "e": 40.008,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "can",
+    "s": 40.008,
+    "e": 40.269,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "still",
+    "s": 40.269,
+    "e": 40.647,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "hear",
+    "s": 40.647,
+    "e": 40.966,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "it.",
+    "s": 40.966,
+    "e": 41.169,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ },
+ {
+  "scene": 12,
+  "start": 41.519,
+  "dur": 4.195,
+  "words": [
+   {
+    "w": "huzz...",
+    "s": 41.639,
+    "e": 42.48,
+    "leo": true,
+    "voice": "af_nicole"
+   },
+   {
+    "w": "huzz...",
+    "s": 42.48,
+    "e": 43.322,
+    "leo": true,
+    "voice": "af_nicole"
+   },
+   {
+    "w": "huzz...",
+    "s": 43.322,
+    "e": 44.164,
+    "leo": true,
+    "voice": "af_nicole"
+   }
+  ]
+ },
+ {
+  "scene": 13,
+  "start": 45.714,
+  "dur": 2.6,
+  "words": [
+   {
+    "w": "Part",
+    "s": 45.834,
+    "e": 46.161,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "three?",
+    "s": 46.161,
+    "e": 46.548,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "Comment",
+    "s": 46.548,
+    "e": 47.053,
+    "leo": false,
+    "voice": "am_michael"
+   },
+   {
+    "w": "HUZZ.",
+    "s": 47.053,
+    "e": 47.381,
+    "leo": false,
+    "voice": "am_michael"
+   }
+  ]
+ }
+]
